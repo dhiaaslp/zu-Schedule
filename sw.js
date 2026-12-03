@@ -1,4 +1,4 @@
-const CACHE='zu-schedule-pwa-2.9-v2';
+const CACHE='zu-schedule-pwa-3.0-v1';
 const PREFIX='zu-schedule-pwa-';
 const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
